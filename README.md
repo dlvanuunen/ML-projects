@@ -13,7 +13,7 @@ Skills learned/revisited:
 ## 📂 Projects
 
 - Project 0 – **Pandas Recap**  
-  A folder for revisited python pandas.
+  A folder for revisiting python pandas.
 
 - Project 1 – **Data Analysis and ML Basics**  
   A folder for data analysis and machine learning basics with **scikit-learn**.
