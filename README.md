@@ -18,7 +18,7 @@ Skills learned/revisited:
 - Project 1 – **Data Analysis and ML Basics**  
   A folder for data analysis and machine learning basics with **scikit-learn**.
 
-- Project 2 – **Energy dataset cleaning*  
+- Project 2 – **Energy dataset cleaning**  
   A folder for **cleaning** real-world energy and weather data.
 
 #
