@@ -8,4 +8,5 @@ __pycache__/
 
 
 # data folders
-/Project 2 - Energy usage forecast/data
+./data
+/data
