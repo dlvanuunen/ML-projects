@@ -18,8 +18,8 @@ Skills learned/revisited:
 - Project 1 – **Data Analysis and ML Basics**  
   A folder for data analysis and machine learning basics with **scikit-learn**.
 
-- Project 2 – **Energy Load Prediction**  
-  A small project that trains a model on **real-world energy consumption and weather data** to predict the **load** given certain weather conditions.
+- Project 2 – **Energy dataset cleaning*  
+  A folder for **cleaning** real-world energy and weather data.
 
 #
 
