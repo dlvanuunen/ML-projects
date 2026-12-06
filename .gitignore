@@ -8,5 +8,4 @@ __pycache__/
 
 
 # data folders
-./data
-/data
+**/data/
