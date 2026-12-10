@@ -9,6 +9,8 @@ Skills learned/revisited:
 - Combining and cleaning data
 - Machine learning basics with **scikit-learn**
 - Evaluating ML models
+- Running Local LLMs using Ollama
+- Natural language processing for structured output
 
 ## 📂 Projects
 
