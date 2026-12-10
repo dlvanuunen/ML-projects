@@ -3,7 +3,7 @@ import pandas as pd
 from pathlib import Path
 
 # Load datafile
-data_file = Path("./Project 2 - Energy usage forecast/data/weather.csv")
+data_file = Path("./Project 2 - Energy and weather data cleaning/data/weather.csv")
 df= pd.read_csv(data_file, skiprows=17)
 
 # Clean column names, renamed to more explicit feature names
@@ -36,7 +36,7 @@ print(df.tail(5))
 print(df.describe())
 
 
-output_file = ("./Project 2 - Energy usage forecast/data/cleaned/weather.csv")
+output_file = ("./Project 2 - Energy and weather data cleaning/data/cleaned/weather.csv")
 df.to_csv(output_file)
 
 

@@ -1,7 +1,7 @@
 import pandas as pd
 from pathlib import Path
 
-files = Path("Project 2 - Energy usage forecast/data").glob("*.csv")
+files = Path("Project 2 - Energy and weather data exploration/data").glob("*.csv")
 
 #Check seperation symbol for files
 # for file in files:

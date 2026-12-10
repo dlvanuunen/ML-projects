@@ -7,7 +7,7 @@ import plotly.io as pio
 pio.renderers.default = "browser"
 
 # Load combined dataset
-data_file = Path("./Project 2 - Energy usage forecast/data/combined_hourly_load2.csv")
+data_file = Path("./Project 2 - Energy and weather data cleaning/data/combined_hourly_load2.csv")
 print(data_file)
 
 df = pd.read_csv(data_file, parse_dates=['DateUTC'])
@@ -20,7 +20,7 @@ df_NL = df_NL.sort_values("DateUTC")
 df_NL = df_NL.set_index('DateUTC')
 
 
-output_file = ("./Project 2 - Energy usage forecast/data/cleaned/energy.csv")
+output_file = ("./Project 2 - Energy and weather data cleaning/data/cleaned/energy.csv")
 df_NL.to_csv(output_file)
 
 
