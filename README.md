@@ -24,7 +24,7 @@ Skills learned/revisited:
   A **FastAPI** service that works as an external tool for **Open WebUI** and reads events from a **CalDAV** calendar on a mail provider.
   - Exposes simple endpoints (e.g. "get events for a date range") that the agent can call
 
-- **Project 3 – LLM Note-to-Calendar Parser**
+- Project 3 – **LLM Note-to-Calendar Parser**
   A **JavaScript** function that uses a locally hosted **Ollama LLM API** to process natural-language messages and extract structured calendar event details.
   - Converts unstructured notes or messages into structured event data, including dates and times.
   - Outputs structured data that can be used to create calendar events automatically.
